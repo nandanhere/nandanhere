@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://nandan.pro/projects/wts"><img width="32%" src="./art/wts.png" alt="WTS — working across repositories with Git worktrees"></a>
-  <a href="https://nandan.pro/projects/ourvision"><img width="32%" src="./art/ourvision.png" alt="OurVision — assistive glasses that read aloud"></a>
-  <a href="https://nandan.pro/projects/pipyps2"><img width="32%" src="./art/pipyps2.png" alt="PiPyPS2 — a Raspberry Pi Pico adapter for a PS2 controller"></a>
+  <a href="https://nandan.pro/projects/wts"><img width="32%" src="./art/wts-card.png" alt="WTS — working across repositories with Git worktrees"></a>
+  <a href="https://nandan.pro/projects/ourvision"><img width="32%" src="./art/ourvision-card.png" alt="OurVision — assistive glasses that read aloud"></a>
+  <a href="https://nandan.pro/projects/pipyps2"><img width="32%" src="./art/pipyps2-card.png" alt="PiPyPS2 — a Raspberry Pi Pico adapter for a PS2 controller"></a>
 </p>
 
 <p align="center">
