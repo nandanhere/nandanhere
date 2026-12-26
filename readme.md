@@ -1,15 +1,30 @@
-[![Pink room with a cassette, letter and computer](https://nandan.pro/nandan-banner.png)](https://nandan.pro)
-
-[nandan.pro](https://nandan.pro) · [Projects](https://nandan.pro/projects) · [Résumé](https://nandan.pro/resume)
-
-<h4 align="left">You'll Generally Find Me Using:</h4>
-<p align="center"> 
- <a href="https://developer.apple.com/swift/"> <img src="https://www.vectorlogo.zone/logos/swift/swift-ar21.svg" alt="swift" width="80" height="40"/> </a>
- <a href="https://www.python.org"> <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="60" height="40"/> </a>
- <a href="https://dart.dev"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="60" height="40"/> </a></p>
-<p align="center"> <a href="https://flutter.dev"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="60" height="40"/> </a><a href="https://firebase.google.com/"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="60" height="40"/> </a> </p>
-<h4 align="left">Profiles:</h4>
 <p align="center">
-<a href="https://www.linkedin.com/in/nandanherekar"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="Nandan Herekar" height="30" width="50" /></a>
-<a href="https://leetcode.com/nanspyro/"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/leetcode.svg" alt="Nandan Herekar" height="30" width="50" /></a>
+  <a href="https://nandan.pro"><img src="./art/room.png" width="100%" alt="Enter Nandan’s room — a cassette, a sealed letter, a floppy disk and a tiny computer"></a>
+</p>
+
+<h1 align="center">Hey, I’m Nandan Herekar.</h1>
+
+<p align="center">
+  I build software. Sometimes I just want my old PS2 controller to work on my laptop.<br>
+  Pick an object to read the story behind it.
+</p>
+
+<p align="center">
+  <a href="https://nandan.pro">Enter the room</a>　·　<a href="https://nandan.pro/projects">All projects</a>　·　<a href="https://nandan.pro/resume">Résumé</a>
+</p>
+
+<p align="center">
+  <a href="https://nandan.pro/projects/wts"><img width="49%" src="./art/wts.png" alt="WTS — working across repositories with Git worktrees"></a>
+  <a href="https://nandan.pro/projects/ourvision"><img width="49%" src="./art/ourvision.png" alt="OurVision — assistive glasses that read aloud"></a>
+  <br>
+  <a href="https://nandan.pro/projects/pipyps2"><img width="49%" src="./art/pipyps2.png" alt="PiPyPS2 — a Raspberry Pi Pico adapter for a PS2 controller"></a>
+  <a href="https://nandan.pro/projects/msrit-connect"><img width="49%" src="./art/msrit-connect.png" alt="MSRIT Connect — the campus app I published after graduation"></a>
+</p>
+
+<p align="center">
+  Go · Python · Swift · Dart · Flutter · Firebase · CircuitPython
+</p>
+
+<p align="center">
+  <a href="mailto:work@nandan.pro">Leave a note</a>　·　<a href="https://www.linkedin.com/in/nandanherekar/">LinkedIn</a>　·　<a href="https://gitlab.com/nandan.herekar">GitLab</a>　·　<a href="https://leetcode.com/u/nanspyro/">LeetCode</a>
 </p>
